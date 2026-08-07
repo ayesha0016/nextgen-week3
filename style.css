@@ -1,11 +1,9 @@
-/* Base styles to supplement framework utilities */
 body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Smooth Scrolling */
 html {
   scroll-behavior: smooth;
 }

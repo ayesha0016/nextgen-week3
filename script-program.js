@@ -1,15 +1,10 @@
-// Stores the initial unmodified dataset
 let allPrograms = [];
 
 const programsContainer = document.getElementById('programsContainer');
 const searchInput = document.getElementById('searchInput');
 
-// Load data when DOM content is fully loaded
 document.addEventListener('DOMContentLoaded', fetchPrograms);
 
-/**
- * Fetch program listings from programs.json
- */
 async function fetchPrograms() {
   try {
     const response = await fetch('programs.json');
@@ -28,11 +23,7 @@ async function fetchPrograms() {
   }
 }
 
-/**
- * Render list items into cards inside the container
- */
 function renderPrograms(programs) {
-  // Clear previous output
   programsContainer.innerHTML = '';
 
   if (programs.length === 0) {
@@ -45,12 +36,10 @@ function renderPrograms(programs) {
   }
 
   programs.forEach(program => {
-    // Generate skill badge HTML tags
     const badgesHtml = program.skills
       .map(skill => `<span class="inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full mr-1 mb-2">${skill}</span>`)
       .join('');
 
-    // Generate full card element
     const card = document.createElement('div');
     card.className = "bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-shadow p-6 flex flex-col justify-between";
     card.innerHTML = `
@@ -73,13 +62,9 @@ function renderPrograms(programs) {
   });
 }
 
-/**
- * Real-time event handler filtering programs by domain and skills
- */
 searchInput.addEventListener('input', (e) => {
   const query = e.target.value.toLowerCase().trim();
 
-  // Always filter relative to original dataset
   const filteredPrograms = allPrograms.filter(program => {
     const matchesDomain = program.domain.toLowerCase().includes(query);
     const matchesSkills = program.skills.some(skill => skill.toLowerCase().includes(query));

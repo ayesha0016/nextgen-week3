@@ -4,8 +4,6 @@ export default function Programs() {
   const [programs, setPrograms] = useState([]);
   const [searchQuery, setSearchQuery] = useState('');
   const [loading, setLoading] = useState(true);
-
-  // Step 6: Fetch JSON data on component mount
   useEffect(() => {
     fetch('programs.json')
       .then((res) => res.json())
@@ -19,7 +17,6 @@ export default function Programs() {
       });
   }, []);
 
-  // Real-time filtering derived state
   const filteredPrograms = programs.filter((program) => {
     const query = searchQuery.toLowerCase().trim();
     const matchesDomain = program.domain.toLowerCase().includes(query);
