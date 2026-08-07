@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "domain": "Web Development",
+    "description": "Learn modern frontend web development by building real-world dynamic projects and interactive applications.",
+    "duration": "4 Weeks",
+    "skills": ["HTML", "CSS", "JavaScript", "Tailwind CSS"],
+    "applyUrl": "index.html#apply-form"
+  },
+  {
+    "id": 2,
+    "domain": "Graphic Design",
+    "description": "Master visual design principles, color theory, typography, and branding assets for digital platforms.",
+    "duration": "4 Weeks",
+    "skills": ["Figma", "Photoshop", "Illustrator", "Branding"],
+    "applyUrl": "index.html#apply-form"
+  },
+  {
+    "id": 3,
+    "domain": "AI Tools & Prompt Engineering",
+    "description": "Explore generative AI models, craft effective prompts, and integrate automated tools into business workflows.",
+    "duration": "4 Weeks",
+    "skills": ["ChatGPT", "Midjourney", "Prompt Design", "Automation"],
+    "applyUrl": "index.html#apply-form"
+  },
+  {
+    "id": 4,
+    "domain": "Data Science",
+    "description": "Analyze complex datasets, generate predictive models, and extract actionable insights through data visualization.",
+    "duration": "4 Weeks",
+    "skills": ["Python", "Pandas", "SQL", "Data Viz"],
+    "applyUrl": "index.html#apply-form"
+  },
+  {
+    "id": 5,
+    "domain": "Video Editing",
+    "description": "Create engaging video content, learn seamless transitions, audio mixing, and visual effects for social media.",
+    "duration": "4 Weeks",
+    "skills": ["Premiere Pro", "After Effects", "Color Grading", "Audio Editing"],
+    "applyUrl": "index.html#apply-form"
+  }
+]
